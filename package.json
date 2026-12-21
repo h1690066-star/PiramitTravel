@@ -1,0 +1,28 @@
+{
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/oswald": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.5"
+  },
+  "name": "piramit-travel",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "node scripts/check.mjs",
+    "poster": "node scripts/poster.mjs",
+    "standalone": "npm run build && node scripts/standalone.mjs",
+    "format": "prettier --write src/*.js src/*.css index.html scripts/*.mjs vite.config.js package.json"
+  },
+  "private": true
+}

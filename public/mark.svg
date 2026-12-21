@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 283" width="450" height="283">
+<defs>
+ <linearGradient id="a" x2=".65" y2="1"><stop stop-color="#b77123"/><stop offset=".32" stop-color="#fff2b6"/><stop offset=".6" stop-color="#dc993c"/><stop offset="1" stop-color="#ffdc92"/></linearGradient>
+ <linearGradient id="b" x2=".25" y2="1"><stop stop-color="#fff1bf"/><stop offset=".96" stop-color="#af6e27"/></linearGradient>
+ <linearGradient id="s"><stop stop-color="#fff0b7"/><stop offset=".17" stop-color="#bc7522"/><stop offset=".54" stop-color="#ffe6a5"/><stop offset=".94" stop-color="#ffe095"/></linearGradient>
+</defs>
+<path d="M213 3 35 256 86 249 213 69 355 275 407 277Z" fill="url(#a)"/>
+<path d="m213 3 194 274-52-2L213 69Z" fill="url(#b)"/>
+<path d="m213 108-97 137 40-10 57-76 82 115h41z" fill="url(#a)"/>
+<path d="m213 108 123 166h-41l-82-115Z" fill="url(#b)"/>
+<path d="M51 220C-62 294 165 273 387 142 227 257 21 307 4 263-3 244 25 228 51 220Z" fill="url(#s)"/>
+<path fill="url(#a)" d="M449 92c-5-4-19 0-29 9l-18 13-37-4-9 5 30 12-12 11-13-1-4 3 11 5 5 11 4-2 2-12 15-9 13 30 6-8-3-34 24-15Q448 95 449 92Z"/>
+</svg>

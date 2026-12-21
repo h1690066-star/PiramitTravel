@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d0d0e" />
+    <meta
+      name="description"
+      content="Piramit Travel — Toshkentdan dunyo bo‘ylab sayohatlar. Turlar, aviachiptalar, mehmonxonalar va sayohat bo‘yicha maslahat."
+    />
+    <meta property="og:title" content="Piramit Travel — Sayohat agentligi" />
+    <meta property="og:image" content="/images/piramit-travel.png" />
+    <link rel="icon" href="/mark.svg" type="image/svg+xml" />
+    <link rel="preload" href="/images/sky.webp" as="image" fetchpriority="high" />
+    <title>Piramit Travel — Sayohat agentligi</title>
+    <link rel="stylesheet" href="/src/style.css" />
+    <link rel="stylesheet" href="/src/sections.css" />
+  </head>
+  <body>
+    <header id="header">
+      <a class="brand" href="#home" aria-label="Piramit Travel">
+        <img src="/mark.svg" alt="" width="67" height="43" />
+        <span>PIRAMIT<small>TRAVEL</small></span>
+      </a>
+      <nav id="navigation">
+        <a href="#home" class="active" data-t="home">Bosh sahifa</a>
+        <a href="#about" data-t="about">Biz haqimizda</a>
+        <a href="#tours" data-t="tours">Yo‘nalishlar</a>
+        <a href="#services" data-t="services">Xizmatlar</a>
+        <a href="#contacts" data-t="contact" class="mobile-contact">Bog‘lanish</a>
+      </nav>
+      <div class="actions">
+        <div class="language">
+          <button id="language" aria-expanded="false" aria-controls="languages" aria-label="Til">
+            <i data-icon="globe"></i><span>UZ</span><i data-icon="chevron"></i>
+          </button>
+          <div id="languages" hidden>
+            <button lang="uz">O‘zbekcha</button><button lang="ru">Русский</button>
+          </div>
+        </div>
+        <a class="contact" href="#contacts"
+          ><span data-t="contact">Bog‘lanish</span><i data-icon="arrow"></i
+        ></a>
+        <button id="menu" aria-label="Menyu" aria-controls="navigation" aria-expanded="false">
+          <i></i><i></i>
+        </button>
+      </div>
+    </header>
+    <main>
+      <div id="home" class="journey">
+        <div class="stage">
+          <div class="sky"></div>
+          <div class="intro">
+            <h1><span>PIRAMIT</span> <span>TRAVEL</span></h1>
+            <div class="invitation">
+              <p data-t="hero">Orzuingizdagi sayohat shu yerdan boshlanadi</p>
+              <a class="button" href="#tours"
+                ><span data-t="discover">Turlarni ko‘rish</span><i data-icon="arrow"></i
+              ></a>
+            </div>
+            <div class="toolbar">
+              <div class="socials">
+                <a
+                  class="circle"
+                  href="https://www.instagram.com/piramittravel/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Instagram"
+                  ><i data-icon="instagram"></i
+                ></a>
+                <a
+                  class="circle"
+                  href="https://t.me/PIRAMMITTRAVEL"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Telegram"
+                  ><i data-icon="telegram"></i
+                ></a>
+              </div>
+              <a class="scroll" href="#about"
+                ><span class="mouse"></span><span data-t="scroll">Pastga suring</span></a
+              >
+              <button id="sound" aria-pressed="false">
+                <span data-t="sound">Ovoz</span
+                ><span class="circle"
+                  ><span class="equalizer"><b></b><b></b><b></b><b></b><b></b></span
+                ></span>
+              </button>
+            </div>
+          </div>
+          <section class="about" aria-labelledby="story">
+            <p class="kicker" data-t="about">Biz haqimizda</p>
+            <h2 id="story">
+              <span data-t="world">Dunyoni</span><br /><em data-t="explore">kashf eting</em>
+            </h2>
+            <p class="copy" data-t="company">
+              Piramit Travel — Toshkentdagi sayohat agentligi. Istanbul ko‘chalaridan Maldiv
+              orollarigacha sizga mos yo‘nalish, parvoz va mehmonxonani birga tanlaymiz.
+            </p>
+            <a class="text-link" href="#tours"
+              ><span data-t="tours">Yo‘nalishlar</span><i data-icon="down"></i
+            ></a>
+          </section>
+          <div class="airspace" aria-hidden="true">
+            <img id="poster" src="/images/jet.webp" alt="" />
+            <canvas id="flight"></canvas>
+          </div>
+        </div>
+        <div id="about"></div>
+      </div>
+      <section id="tours" class="section"></section>
+      <section id="services" class="section"></section>
+    </main>
+    <footer id="contacts"></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
